@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report Issue | CampusFix</title>
+<meta name="description" content="Submit a new campus issue complaint.">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app" data-page="report-issue" data-layout="student">
+<div id="app-sidebar"></div>
+<div class="app-main">
+<div id="app-topbar"></div>
+<main class="app-content">
+<div class="page-title"><div><h1>Report an issue</h1><p>Describe the problem so the facilities team can act quickly.</p></div></div>
+<div class="success-box" id="successBox" hidden role="status"><i class="fa-solid fa-circle-check"></i><div><strong>Complaint submitted</strong><p style="margin:2px 0 8px">Your complaint ID is <span class="mono" id="successId"></span>.</p><a class="btn btn-primary btn-sm" href="my-complaints.html">View my complaints</a></div></div>
+<section class="panel" style="max-width:760px"><form id="reportForm" novalidate>
+<div class="field"><label for="title">Issue title <span class="req" aria-hidden="true">*</span></label><input id="title" name="title" type="text" placeholder="e.g. Projector not working in Room 204"></div>
+<div class="field"><label for="description">Description <span class="req" aria-hidden="true">*</span></label><textarea id="description" name="description" placeholder="What is wrong, and how does it affect you?"></textarea></div>
+<div class="form-row"><div class="field"><label for="category">Category <span class="req" aria-hidden="true">*</span></label><select id="category" name="category"></select></div><div class="field"><label for="priority">Priority <span class="req" aria-hidden="true">*</span></label><select id="priority" name="priority"></select></div></div>
+<div class="field"><label for="location">Building / location <span class="req" aria-hidden="true">*</span></label><input id="location" name="location" type="text" placeholder="e.g. Main Building, Room 204"></div>
+<div class="field"><label for="image">Image (optional, max 2 MB)</label><div class="upload"><input id="image" name="image" type="file" accept="image/*"><span class="muted" id="fileName">No file selected</span></div></div>
+<button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Submit complaint</button></form></section>
+</main>
+</div>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/complaints.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

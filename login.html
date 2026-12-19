@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | CampusFix</title>
+<meta name="description" content="Sign in to CampusFix with a simulated demo login.">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="" data-page="login" data-layout="public">
+<header id="site-header"></header>
+<main>
+<section class="auth-wrap"><div class="auth-card"><h1>Welcome back</h1><p>Sign in to your CampusFix workspace.</p>
+<div class="notice"><i class="fa-solid fa-triangle-exclamation"></i><span><strong>Simulated authentication.</strong> This is a frontend demo. Nothing is verified by a server and data stays in your browser.</span></div>
+<form id="loginForm" novalidate>
+<div class="role-switch" role="radiogroup" aria-label="Sign in as"><label><input type="radio" name="role" value="student" checked><span><i class="fa-solid fa-user-graduate"></i> Student</span></label><label><input type="radio" name="role" value="admin"><span><i class="fa-solid fa-user-shield"></i> Admin</span></label></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="username" placeholder="you@college.edu"></div>
+<div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password"></div>
+<div class="row-between"><label class="check"><input type="checkbox" name="remember"> Remember me</label><a href="#" id="forgotLink">Forgot password?</a></div>
+<button class="btn btn-primary btn-block" type="submit">Login</button></form>
+<div class="demo-creds"><strong>Demo accounts</strong><br>Student: <code>student@campusfix.demo</code> / <code>Student@123</code><br>Admin: <code>admin@campusfix.demo</code> / <code>Admin@123</code><br>
+<button type="button" class="btn btn-ghost btn-sm" data-fill="student">Fill student</button><button type="button" class="btn btn-ghost btn-sm" data-fill="admin">Fill admin</button></div>
+<p class="muted" style="margin:18px 0 0;font-size:.9rem">New here? <a href="register.html">Create a demo account</a></p></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/complaints.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

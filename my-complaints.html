@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Complaints | CampusFix</title>
+<meta name="description" content="Search, filter and view your complaints.">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app" data-page="my-complaints" data-layout="student">
+<div id="app-sidebar"></div>
+<div class="app-main">
+<div id="app-topbar"></div>
+<main class="app-content">
+<div class="page-title"><div><h1>My complaints</h1><p>Track the issues you have reported.</p></div><a class="btn btn-primary" href="report-issue.html"><i class="fa-solid fa-plus"></i> Report an issue</a></div>
+<section class="panel"><div class="toolbar"><input class="input" id="search" type="search" placeholder="Search by ID, title or location" aria-label="Search complaints"><select class="input" id="fCategory" aria-label="Filter by category"></select><select class="input" id="fStatus" aria-label="Filter by status"></select><select class="input" id="fPriority" aria-label="Filter by priority"></select><button type="button" class="btn btn-outline btn-sm" id="clearFilters">Clear</button></div><p class="result-count" id="resultCount" aria-live="polite"></p><div class="table-wrap"><table class="data"><thead><tr><th>Complaint ID</th><th>Issue title</th><th>Category</th><th>Date</th><th>Priority</th><th>Status</th><th>Action</th></tr></thead><tbody id="complaintsBody"></tbody></table></div></section>
+</main>
+</div>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/complaints.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

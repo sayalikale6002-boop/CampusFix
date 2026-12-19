@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Dashboard | CampusFix</title>
+<meta name="description" content="Administrative overview of complaints, users, staff and analytics.">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app" data-page="admin-dashboard" data-layout="admin">
+<div id="app-sidebar"></div>
+<div class="app-main">
+<div id="app-topbar"></div>
+<main class="app-content">
+<div class="page-title"><div><h1>Admin dashboard</h1><p>Campus-wide overview of reported issues.</p></div><a class="btn btn-primary" href="manage-complaints.html">Manage complaints</a></div>
+<div class="stat-grid"><div class="stat "><div class="icon-box"><i class="fa-solid fa-clipboard-list"></i></div><div><strong data-stat="total">0</strong><span>Total complaints</span></div></div><div class="stat s-amber"><div class="icon-box"><i class="fa-solid fa-hourglass-half"></i></div><div><strong data-stat="pending">0</strong><span>Pending</span></div></div><div class="stat "><div class="icon-box"><i class="fa-solid fa-gears"></i></div><div><strong data-stat="progress">0</strong><span>In Progress</span></div></div><div class="stat s-green"><div class="icon-box"><i class="fa-solid fa-circle-check"></i></div><div><strong data-stat="resolved">0</strong><span>Resolved</span></div></div><div class="stat s-red"><div class="icon-box"><i class="fa-solid fa-triangle-exclamation"></i></div><div><strong data-stat="critical">0</strong><span>Open critical issues</span></div></div></div>
+<div class="chart-grid"><section class="panel"><div class="panel-head"><h2>Complaint trends</h2></div><div class="chart-box"><canvas id="trendChart" role="img" aria-label="Complaints per month"></canvas></div></section>
+<section class="panel"><div class="panel-head"><h2>Category distribution</h2></div><div class="chart-box"><canvas id="categoryChart" role="img" aria-label="Complaints by category"></canvas></div></section>
+<section class="panel"><div class="panel-head"><h2>Priority distribution</h2></div><div class="chart-box"><canvas id="priorityChart" role="img" aria-label="Complaints by priority"></canvas></div></section></div>
+<section class="panel" style="margin-top:24px"><div class="panel-head"><h2>Recent complaints</h2><a class="btn btn-ghost btn-sm" href="manage-complaints.html">Open management table</a></div><div class="table-wrap"><table class="data"><thead><tr><th>ID</th><th>Issue</th><th>Category</th><th>Date</th><th>Priority</th><th>Status</th></tr></thead><tbody id="recentBody"></tbody></table></div></section>
+<section class="panel" id="users"><div class="panel-head"><h2>Manage users</h2></div><div class="table-wrap"><table class="data"><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Department</th><th>Complaints</th></tr></thead><tbody id="usersBody"></tbody></table></div></section>
+<section class="panel" id="staff"><div class="panel-head"><h2>Staff management</h2></div><div class="staff-grid" id="staffGrid"></div></section>
+<section class="panel" id="analytics"><div class="panel-head"><h2>Analytics</h2></div><div class="kpis" id="kpis"></div></section>
+<section class="panel" id="settings"><div class="panel-head"><h2>Settings</h2></div><p class="muted">Data lives only in this browser. Export it or reset to the original sample data.</p><div class="settings-actions"><button type="button" class="btn btn-outline" id="exportData"><i class="fa-solid fa-download"></i> Export complaints (JSON)</button><button type="button" class="btn btn-danger" id="resetData"><i class="fa-solid fa-rotate-left"></i> Reset demo data</button></div></section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/complaints.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
